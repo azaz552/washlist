@@ -1,0 +1,123 @@
+/* App.css */
+
+/* Corps général */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Conteneur du formulaire */
+.form-container {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Titre */
+.form-container h1 {
+  text-align: center;
+  color: #6a1b9a;
+  margin-bottom: 25px;
+  font-size: 2rem;
+}
+
+/* Groupes input */
+.input-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  margin:10px;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #f9f9f9;
+}
+
+/* Focus sur input */
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #6a1b9a;
+  box-shadow: 0 0 5px rgba(106, 27, 154, 0.5);
+}
+
+/* Labels flottants */
+.input-group label {
+  position: absolute;
+  left: 15px;
+  top: 12px;
+  background-color: #fff;
+  padding: 0 5px;
+  color: #aaa;
+  font-size: 1rem;
+  pointer-events: none;
+  transition: 0.3s ease all;
+}
+
+/* Si input a du texte */
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label,
+.input-group textarea:focus + label,
+.input-group textarea:not(:placeholder-shown) + label {
+  top: -10px;
+  left: 10px;
+  font-size: 0.8rem;
+  color: #6a1b9a;
+}
+
+/* Textarea */
+.input-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Bouton */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #6a1b9a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #8e24aa;
+  transform: scale(1.05);
+}
+
+/* Message de succès */
+.success-message {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #2e7d32;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #e8f5e9;
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+  .form-container {
+    padding: 30px 20px;
+  }
+}
